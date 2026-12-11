@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-11",
+  "machine": {
+    "gpu": "RTX 4050 Laptop GPU",
+    "vram_mb": 6140,
+    "ram_mb": 16011,
+    "comfyui_root": "D:\\ComfyUI\\ComfyUI_windows_portable\\ComfyUI\\models",
+    "rembg_root": "C:\\Users\\21165\\.rembg\\models"
+  },
+  "comfyui_directories": [
+    {"folder": "checkpoints", "files": 6, "mb": 27400.63, "purpose": "SDXL/Illustrious、Meina、LTXV 主底模", "keep_policy": "保留 1 套常用 SDXL；其余按需求下载"},
+    {"folder": "unet", "files": 3, "mb": 22938.26, "purpose": "FLUX FP8/GGUF、NOVA 3DCG UNet", "keep_policy": "不做 FLUX/3DCG 时优先清理"},
+    {"folder": "diffusers", "files": 40, "mb": 6619.83, "purpose": "NOVA 3DCG diffusers 整包", "keep_policy": "不做 3DCG 手办质感时可删"},
+    {"folder": "vae", "files": 6, "mb": 4935.5, "purpose": "FLUX AE、SDXL VAE、LTXV VAE、Anything VAE", "keep_policy": "保留当前主底模对应 VAE；重复 VAE 可删"},
+    {"folder": "text_encoders", "files": 3, "mb": 4901.96, "purpose": "FLUX T5XXL、CLIP-L", "keep_policy": "仅 FLUX 工作流需要；清理 FLUX 时可一起删"},
+    {"folder": "controlnet", "files": 3, "mb": 4772.45, "purpose": "SDXL OpenPose、Scribble 姿势/线稿控制", "keep_policy": "只在固定姿势或线稿参考时保留"},
+    {"folder": "animatediff_models", "files": 2, "mb": 2501.88, "purpose": "SD1.5/SDXL AnimateDiff 运动模型", "keep_policy": "暂不做动画时可删"},
+    {"folder": "clip_vision", "files": 2, "mb": 2411.24, "purpose": "IP-Adapter 视觉编码", "keep_policy": "多图参考/角色一致性工作流需要"},
+    {"folder": "ipadapter", "files": 2, "mb": 1336.08, "purpose": "SDXL IP-Adapter 权重", "keep_policy": "与 clip_vision 配套使用"},
+    {"folder": "background_removal", "files": 2, "mb": 423.88, "purpose": "ComfyUI 原生背景移除模型 BiRefNet", "keep_policy": "抠图主途径，当前保留"},
+    {"folder": "loras", "files": 2, "mb": 128.39, "purpose": "SD1.5 LCM 加速 LoRA", "keep_policy": "不是角色/服装 LoRA；不需要加速采样可删"},
+    {"folder": "upscale_models", "files": 2, "mb": 63.86, "purpose": "4x NMKD 放大模型", "keep_policy": "出图后超分时保留；仅做立绘抠图可删"},
+    {"folder": "vae_approx", "files": 7, "mb": 14.05, "purpose": "轻量预览 VAE", "keep_policy": "占用很小，可保留"}
+  ],
+  "comfyui_files_over_1mb": [
+    {"mb": 16447.57, "path": "unet/flux1-dev-fp8.safetensors"},
+    {"mb": 6616.63, "path": "checkpoints/hassakuXLIllustrious_v22.safetensors"},
+    {"mb": 6616.63, "path": "checkpoints/Illustrious-XL-v2.0.safetensors"},
+    {"mb": 6616.63, "path": "checkpoints/waiIllustriousSDXL_v170.safetensors"},
+    {"mb": 6490.7, "path": "unet/flux1-dev-Q4_K_S.gguf"},
+    {"mb": 4897.26, "path": "diffusers/nova3dcg_v40/unet/diffusion_pytorch_model.safetensors"},
+    {"mb": 4667.22, "path": "text_encoders/t5xxl_fp8_e4m3fn.safetensors"},
+    {"mb": 4255.0, "path": "checkpoints/ltxv-2b-0.9.8-distilled-fp8.safetensors"},
+    {"mb": 3295.73, "path": "checkpoints/MeinaV7-pruned.safetensors"},
+    {"mb": 2411.24, "path": "clip_vision/clip_vision_h.safetensors"},
+    {"mb": 2386.23, "path": "controlnet/controlnet_openpose_sdxl.safetensors"},
+    {"mb": 2386.23, "path": "controlnet/controlnet_scribble_sdxl.safetensors"},
+    {"mb": 2378.33, "path": "vae/ltx_vae_full.safetensors"},
+    {"mb": 1599.12, "path": "vae/ltx_vae.safetensors"},
+    {"mb": 1595.75, "path": "animatediff_models/v3_sd15_mm.ckpt"},
+    {"mb": 1325.02, "path": "diffusers/nova3dcg_v40/text_encoder_2/model.safetensors"},
+    {"mb": 906.13, "path": "animatediff_models/mm_sdxl_v10_beta.ckpt"},
+    {"mb": 670.04, "path": "ipadapter/ip-adapter_sdxl.safetensors"},
+    {"mb": 666.04, "path": "ipadapter/ip-adapter_sdxl_vit-h.safetensors"},
+    {"mb": 423.88, "path": "background_removal/birefnet.safetensors"},
+    {"mb": 319.77, "path": "vae/ae.safetensors"},
+    {"mb": 319.14, "path": "vae/sdxl_vae.safetensors"},
+    {"mb": 319.14, "path": "vae/anything-v5-vae.safetensors"},
+    {"mb": 234.74, "path": "diffusers/nova3dcg_v40/text_encoder/model.safetensors"},
+    {"mb": 234.74, "path": "text_encoders/clip_l.safetensors"},
+    {"mb": 159.58, "path": "diffusers/nova3dcg_v40/vae/diffusion_pytorch_model.safetensors"},
+    {"mb": 128.39, "path": "loras/lcm-lora-sdv1-5.safetensors"},
+    {"mb": 63.86, "path": "upscale_models/4x_NMKD-Superscale-SP_178000_G.pth"}
+  ],
+  "rembg_models": [
+    {"model": "u2net", "mb": 167.84, "path": "u2net/u2net.onnx", "purpose": "通用主体分割", "keep_policy": "本地抠图备选；暂不用 rembg 可删"},
+    {"model": "isnet-anime", "mb": 167.91, "path": "isnet-anime/isnet-anime.onnx", "purpose": "动漫向主体分割", "keep_policy": "若只用 ComfyUI BiRefNet，可先删"}
+  ],
+  "lora_notes": {
+    "installed": ["lcm-lora-sdv1-5.safetensors"],
+    "missing": ["角色外观 LoRA", "服装差分 LoRA", "画风 LoRA", "五官/手部补强 LoRA", "表情差分 LoRA"],
+    "rule": "按需求下载，优先兼容现有 SDXL/Illustrious 底模；不要把 SD1.5 LoRA 直接套到 SDXL。"
+  }
+}
